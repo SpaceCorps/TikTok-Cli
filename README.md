@@ -1,17 +1,21 @@
-# TikTok CLI
+# TikTok CLI: scrape TikTok videos and profiles from your terminal
+
+[![TikTok CLI: scrape TikTok videos and profiles from your terminal](docs/og-image.png)](https://spacecorps.github.io/TikTok-Cli/)
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/TikTok-Cli?color=orange&label=version)](https://github.com/SpaceCorps/TikTok-Cli/releases/latest)
 [![CI](https://github.com/SpaceCorps/TikTok-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/TikTok-Cli/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/TikTok-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A blazing fast, native command-line tool and agent interface for scraping TikTok videos, user profiles, hashtags, and search results via [Apify](https://apify.com). Built in Rust for developers and autonomous AI workflows.
+**TikTok CLI** is a command-line TikTok scraper. It collects videos, creator profiles, hashtags and search results through [Apify](https://apify.com) and prints clean YAML or JSON for scripts and AI agents. It is one native Rust binary; you need an Apify API token.
+
+[Install](#installation) · [Quickstart](#quickstart) · [Commands](#command-reference) · [Documentation](https://spacecorps.github.io/TikTok-Cli/) · [AI agent guide](https://spacecorps.github.io/TikTok-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- ⚡ **Sub-5ms Startup**: Compiled as a standalone native binary with zero runtime dependencies. Executes in ~1–3 ms with no runtime startup delay.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration**: Store and manage API tokens securely in your host operating system vault (macOS Keychain, Linux Secret Service, Windows DPAPI) via `tiktok login` or `tiktok accounts add`.
 - 🌐 **Complete TikTok Scraper Capabilities**: Scrape creator profiles (`profile`), hashtags (`hashtag`), top videos and user accounts (`search`), and individual video URLs with related videos (`video`).
 - 🤖 **AI Agent Native**: Clean YAML default output for human and LLM terminal inspection, deterministic `--json` mode for agent loops and `jq`, and structured error envelopes on `stderr`.
@@ -138,6 +142,19 @@ tiktok video "https://www.tiktok.com/@user/video/1234567890" --related 5 --json
 | `5` | `rate_limited` | Rate limit or compute budget exceeded |
 | `6` | `invalid_input` | Parameter or validation error |
 | `7` | `no_account` | No account or API token configured |
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [YouTube CLI](https://github.com/SpaceCorps/Youtube-Cli) | Videos, channels, playlists and search results via Apify. |
+| [Twitter / X CLI](https://github.com/SpaceCorps/Twitter-Cli) | Search and scrape tweets, profiles and threads via Apify. |
+| [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) | Search and scrape Reddit communities, posts and comments via Apify. |
+| [LinkedIn CLI](https://github.com/SpaceCorps/Linkedin-Cli) | Fetch profiles and extract posts via Apify. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
